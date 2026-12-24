@@ -29,11 +29,11 @@
       "arrival_card": "008EBA3051",
       "arrival_instruction": "Burası Vezne, hoş geldiniz.",
       "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
-      "return_start_instruction": "Kesişim noktasına ulaşmak için 15 metre geri ilerleyiniz.",
+      "return_start_instruction": "Kesişim noktasına ulaşmak için 15 metre geri yönde ilerleyiniz.",
       "return_route": [
         {
           "card": "008E56AB26",
-          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için 20 metre düz ilerleyiniz."
+          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için sağa dönüp 20 metre düz ilerleyiniz."
         }
       ],
       "return_finish_card": "0096C98FB6",
@@ -56,7 +56,7 @@
       "return_route": [
         {
           "card": "008E56AB26",
-          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için 20 metre düz ilerleyiniz."
+          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için sola dönüp 20 metre düz ilerleyiniz."
         }
       ],
       "return_finish_card": "0096C98FB6",
