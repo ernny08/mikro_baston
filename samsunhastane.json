@@ -33,11 +33,11 @@
       "arrival_card": "0096940064",
       "arrival_instruction": "Burası Kardiyoloji, hoş geldiniz.",
       "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
-      "return_start_instruction": "İlk kesişim noktasına ulaşmak için 25 metre geri ilerleyiniz.",
+      "return_start_instruction": "İlk kesişim noktasına ulaşmak için 25 metre geri yönde ilerleyiniz.",
       "return_route": [
         {
           "card": "0049597F32",
-          "instruction": "İlk kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için 15 metre düz ilerleyiniz."
+          "instruction": "İlk kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için sağa dönüp 15 metre düz ilerleyiniz."
         }
       ],
       "return_finish_card": "003D485043",
@@ -56,11 +56,11 @@
       "arrival_card": "008DAE493F",
       "arrival_instruction": "Burası Dahiliye, hoş geldiniz.",
       "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
-      "return_start_instruction": "İlk kesişim noktasına ulaşmak için 20 metre geri ilerleyiniz.",
+      "return_start_instruction": "İlk kesişim noktasına ulaşmak için 20 metre geri yönde ilerleyiniz.",
       "return_route": [
         {
           "card": "0049597F32",
-          "instruction": "İlk kesişim noktasındasınız. Sola dönünüz ve giriş ve çıkış kapısına ulaşmak için 15 metre ilerleyiniz."
+          "instruction": "İlk kesişim noktasındasınız. giriş ve çıkış kapısına ulaşmak için sola dönüp 15 metre düz ilerleyiniz."
         }
       ],
       "return_finish_card": "003D485043",
@@ -83,11 +83,11 @@
       "arrival_card": "008E5D43C5",
       "arrival_instruction": "Burası Dermatoloji, hoş geldiniz.",
       "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
-      "return_start_instruction": "İkinci kesişim noktasına ulaşmak için 15 metre geri ilerleyiniz.",
+      "return_start_instruction": "İkinci kesişim noktasına ulaşmak için 15 metre geri yönde ilerleyiniz.",
       "return_route": [
         {
           "card": "003D0F94C0",
-          "instruction": "İkinci kesişim noktasındasınız. İlk kesişim noktasına kadar 20 metre düz ilerleyiniz."
+          "instruction": "İkinci kesişim noktasındasınız. İlk kesişim noktası için sola dönüp 20 metre düz ilerleyiniz."
         },
         {
           "card": "0049597F32",
